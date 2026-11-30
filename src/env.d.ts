@@ -38,8 +38,14 @@ declare module 'axios' {
   interface AxiosRequestConfig {
     /** 请求元信息：isToken 是否携带令牌（默认携带）；isSerialize 是否表单序列化提交 */
     meta?: { isToken?: boolean; isSerialize?: boolean };
-    /** 以 AES 加密令牌头（crypto 前缀） */
+    /** 以 text/plain 提交请求体 */
+    text?: boolean;
+    /** 以 SM2 公钥加密令牌头（crypto 前缀） */
     cryptoToken?: boolean;
+    /** 请求与响应报文整体加解密（SM2 信封） */
+    cryptoData?: boolean;
+    /** 报文加密会话密钥，响应解密时取用 */
+    _cryptoKey?: string;
   }
 }
 

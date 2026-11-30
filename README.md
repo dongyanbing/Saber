@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Release-V5.0.0-blue.svg" alt="Downloads">
+  <img src="https://img.shields.io/badge/Release-V5.1.0-blue.svg" alt="Downloads">
   <img src="https://img.shields.io/badge/JDK-21+-green.svg" alt="Build Status">
   <img src="https://img.shields.io/badge/license-Apache%202-blue.svg" alt="Build Status">
-  <img src="https://img.shields.io/badge/Spring%20Cloud-2025.1-blue.svg" alt="Coverage Status">
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-blue.svg" alt="Downloads">
+  <img src="https://img.shields.io/badge/Spring%20Cloud-2025.1.5-blue.svg" alt="Coverage Status">
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1.3-blue.svg" alt="Downloads">
   <a href="https://central.sonatype.com/artifact/org.springblade/blade-core-bom/versions">
     <img src="https://img.shields.io/nexus/r/https/oss.sonatype.org/org.springblade/blade-core-bom.svg?style=flat-square" alt="Downloads">
   </a>
@@ -33,16 +33,35 @@
 
 ## 核心技术栈
 
-| 技术栈                  | 版本         |
-|----------------------|------------|
-| Java                 | 21+        |
-| NodeJS               | 18+        |
-| Spring               | 7.0.8      |
-| Spring Boot          | 4.1.0      |
-| Spring Cloud         | 2025.1.2   |
+### Saber 前端
+
+| 技术栈 | 版本 |
+| --- | --- |
+| Node.js | 22+ |
+| Vue | 3.5.40 |
+| TypeScript | 5.9.3 |
+| Vite | 5.4.21 |
+| Element Plus | 2.14.3 |
+| Avue | 3.9.2 |
+| Vue Router | 4.6.4 |
+| Vuex | 4.1.0 |
+| Vue I18n | 11.4.8 |
+| Axios | 1.19.0 |
+| sm-crypto | 0.4.0 |
+
+### 配套后端
+
+| 技术栈 | 版本 |
+| --- | --- |
+| Java | 21+ |
+| Spring Framework | 7.0.11 |
+| Spring Boot | 4.1.3 |
+| Spring Cloud | 2025.1.5 |
+| Spring Boot Admin | 4.1.5 |
 | Spring Cloud Alibaba | 2025.1.0.0 |
-| Nacos Alibaba        | 3.2.2      |
-| Mybatis Plus         | 3.5.17     |
+| Nacos | 3.2.4 |
+| MyBatis-Plus | 3.5.17 |
+| Jackson（业务接口） | 3.1.7 |
 
 
 ## 工程结构

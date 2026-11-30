@@ -10,6 +10,7 @@ export const getList = (current, size, params) => {
       size,
     },
     cryptoToken: false,
+    cryptoData: false,
   })
 }
 
@@ -21,6 +22,7 @@ export const remove = (ids) => {
       ids,
     },
     cryptoToken: false,
+    cryptoData: false,
   })
 }
 
@@ -30,6 +32,7 @@ export const add = (row) => {
     method: 'post',
     data: row,
     cryptoToken: false,
+    cryptoData: false,
   })
 }
 
@@ -39,6 +42,7 @@ export const update = (row) => {
     method: 'post',
     data: row,
     cryptoToken: false,
+    cryptoData: false,
   })
 }
 
@@ -50,6 +54,7 @@ export const getNotice = (id) => {
       id
     },
     cryptoToken: false,
+    cryptoData: false,
   })
 }
 

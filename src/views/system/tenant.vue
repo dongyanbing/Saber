@@ -43,7 +43,7 @@ interface TenantEntity {
   linkman?: string;
   contactNumber?: string;
   address?: string;
-  domain?: string;
+  domainUrl?: string;
 }
 
 // 新增与编辑共用的表单模型，字段均可选
@@ -132,7 +132,7 @@ const option = reactive({
     },
     {
       label: '域名地址',
-      prop: 'domain',
+      prop: 'domainUrl',
       span: 24,
     },
   ],

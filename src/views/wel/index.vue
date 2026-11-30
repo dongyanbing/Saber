@@ -2,7 +2,7 @@
   <basic-container>
     <third-register></third-register>
     <p style="text-align: center">
-      <img src="https://img.shields.io/badge/Release-V5.0.2-green.svg" alt="Downloads" />
+      <img src="https://img.shields.io/badge/Release-V5.1.0-green.svg" alt="Downloads" />
       <img src="https://img.shields.io/badge/JDK-21+-green.svg" alt="Build Status" />
       <img
         src="https://img.shields.io/badge/Spring%20Cloud-2025.1-blue.svg"
@@ -207,6 +207,36 @@
         <el-col :span="24">
           <basic-container>
             <el-collapse v-model="logActiveNames" @change="handleChange">
+              <el-collapse-item
+                title="5.1.0发布 重构接口序列化与响应视图，引入国密数字信封和声明式菜单鉴权"
+                name="50"
+              >
+                <div>1.[升级]SpringBoot 至 4.1.3</div>
+                <div>2.[升级]SpringBootAdmin 至 4.1.5</div>
+                <div>3.[升级]SpringCloud 至 2025.1.5</div>
+                <div>4.[升级]Spring 至 7.0.11</div>
+                <div>5.[升级]SpringDoc 至 3.1.1</div>
+                <div>6.[升级]业务接口序列化迁移至 Jackson 3.1.7，沿用原有日期格式与字段顺序</div>
+                <div>7.[升级]令牌加密由 AES 切换为 SM2，复用登录密钥对</div>
+                <div>8.[新增]国密数字信封以 SM2 封装密钥、SM4 加密报文、HMAC-SM3 校验完整性</div>
+                <div>9.[新增]@ApiCrypto 支持控制器或方法级报文加解密，也可单独解密查询参数</div>
+                <div>10.[新增]@PreAuth 支持按菜单或按钮编码鉴权，多个编码匹配任一项即可</div>
+                <div>11.[新增]MVC 登录拦截器支持 @PermitAll，可在控制器或方法上声明免登录</div>
+                <div>12.[新增]JSON 读写扩展接口，支持分别定制请求体解析规则和响应格式</div>
+                <div>13.[新增]按表名前缀识别已映射租户字段的业务表，自动启用租户隔离</div>
+                <div>14.[新增]业务缓存支持按租户 ID 隔离，各租户可独立读写同名缓存</div>
+                <div>15.[新增]OSS 支持读取私有文件流，并生成可指定有效期的下载链接</div>
+                <div>16.[新增]BaseService 支持按主键批量变更业务状态，并记录更新时间</div>
+                <div>17.[新增]blade-core-auto 替代 mica-auto，编译时生成自动配置清单</div>
+                <div>18.[优化]@BladeView 适配 Jackson 3，支持按接口或用户角色筛选响应字段</div>
+                <div>19.[优化]实体与生成模板改用 @JsonFormat，将长整型主键输出为字符串</div>
+                <div>20.[优化]Cloud 网关使用 Jackson 3 输出鉴权失败和全局异常响应</div>
+                <div>21.[优化]Boot 本地校验菜单权限，Cloud 通过 Feign 向系统服务查询角色授权</div>
+                <div>22.[优化]Saber 可按请求加密查询参数和请求体，每次使用独立会话密钥</div>
+                <div>23.[优化]Saber 解密前校验报文完整性，并单独处理 JSON 错误响应</div>
+                <div>24.[优化]TenantEntity 迁入租户模块，Boot 和 Cloud 同步更新实体生成模板</div>
+                <div>25.[优化]租户域名列改为 domain_url，从 5.0.2 升级时需执行配套 SQL</div>
+              </el-collapse-item>
               <el-collapse-item
                 title="5.0.2发布 统一客户端IP可信解析规则，升级适配各项依赖最新版本"
                 name="49"
@@ -836,7 +866,7 @@ defineOptions({ name: 'wel' });
 
 // 折叠面板默认展开项
 const activeNames = ref(['1', '2', '3', '5']);
-const logActiveNames = ref(['49']);
+const logActiveNames = ref(['50']);
 
 // 折叠面板展开状态变化回调
 const handleChange = (val: string | number | Array<string | number>) => {
